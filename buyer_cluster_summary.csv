@@ -1,0 +1,5 @@
+Cluster,total_clients,average_age,average_satisfaction,average_properties,average_investment,average_property_price,investment_buyers,loan_applicants,company_clients
+0,85,65.87,3.71,6.38,2135738.39,338006.3,23,29,2
+1,762,56.31,3.03,3.53,1449565.64,413674.49,228,273,0
+2,1052,56.61,2.97,3.53,1055361.44,299754.68,330,391,0
+3,101,48.34,3.03,3.58,1231722.25,345420.66,34,43,101
